@@ -1,4 +1,57 @@
+# Robots.txt for Imprimatur Kenya
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+
+# Explicitly allow major search engines
 User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+# Disallow unnecessary files and directories
+Disallow: /node_modules/
+Disallow: /src/
+Disallow: /.git/
+Disallow: /.vscode/
+Disallow: /dist/
+Disallow: *.json
+Disallow: *.ts
+Disallow: *.tsx
+Disallow: *.js.map
+
+# Allow important files
+Allow: /public/
+Allow: /lovable-uploads/
+Allow: *.css
+Allow: *.js
+Allow: *.png
+Allow: *.jpg
+Allow: *.jpeg
+Allow: *.svg
+Allow: *.webp
+
+# Sitemap location
+Sitemap: https://imprimatur.co.ke/sitemap.xml
+
+# Host preference
+Host: https://imprimatur.co.keoglebot
 Allow: /
 
 User-agent: Bingbot

@@ -5,20 +5,20 @@ import { ChevronLeft, ChevronRight, Sparkles, Megaphone, Users, Calendar } from 
 const slides = [
   {
     image: "https://i0.wp.com/imprimatur.co.ke/wp-content/uploads/2025/03/campaign-creators-RSc6D7bO0fA-unsplash.jpg?resize=1500%2C961&ssl=1",
-    title: "WE ARE A TRIBE",
-    subtitle: "AN IMAGINATIVE TRIBE",
+    title: "Leading Financial Services in Kenya",
+    subtitle: "Imprimatur Kenya - Your Trusted Partner for Investment Management & Corporate Finance",
     icon: Users
   },
   {
     image: "https://images.unsplash.com/photo-1556761175-4b46a572b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
-    title: "Experiential Marketing Excellence", 
-    subtitle: "Elevating consumer experience through data-driven insights",
+    title: "Premier Investment Management", 
+    subtitle: "Expert portfolio management and wealth creation strategies for Kenya and East Africa",
     icon: Sparkles
   },
   {
     image: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80",
-    title: "Brand Activation Solutions",
-    subtitle: "Enabling last mile product awareness and availability",
+    title: "Corporate Finance Solutions",
+    subtitle: "Comprehensive corporate advisory and financial solutions for businesses in Kenya",
     icon: Megaphone
   }
 ];
@@ -65,11 +65,8 @@ export const Hero = () => {
               }`}
             >
               <div
-                className="absolute inset-0 bg-cover bg-center bg-no-repeat transform transition-transform duration-1000 hero-background"
-                style={{ 
-                  backgroundImage: `url(${slide.image})`,
-                  transform: index === currentSlide ? 'scale(1)' : 'scale(1.1)'
-                }}
+                className={`absolute inset-0 bg-cover bg-center bg-no-repeat transform transition-transform duration-1000 hero-background ${index === currentSlide ? "hero-bg-active" : "hero-bg-inactive"}`}
+                data-bg={slide.image}
               />
             <div className="absolute inset-0 bg-gradient-to-r from-slate-900/90 via-purple-900/70 to-slate-800/90" />
             <div className="relative h-full flex items-center justify-center text-center text-white z-10">
@@ -117,6 +114,7 @@ export const Hero = () => {
       <button
         onClick={prevSlide}
         aria-label="Previous slide"
+        title="Previous slide"
         className="absolute left-8 top-1/2 transform -translate-y-1/2 glass-effect hover:bg-white/20 text-white p-4 rounded-full transition-all duration-300 hover:scale-110 group"
       >
         <ChevronLeft className="h-6 w-6 group-hover:animate-pulse" />
@@ -125,17 +123,18 @@ export const Hero = () => {
       <button
         onClick={nextSlide}
         aria-label="Next slide"
+        title="Next slide"
         className="absolute right-8 top-1/2 transform -translate-y-1/2 glass-effect hover:bg-white/20 text-white p-4 rounded-full transition-all duration-300 hover:scale-110 group"
       >
         <ChevronRight className="h-6 w-6 group-hover:animate-pulse" />
       </button>
-
-      {/* Modern slide indicators */}
       <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 flex space-x-3">
         {slides.map((_, index) => (
           <button
             key={index}
             onClick={() => setCurrentSlide(index)}
+            title={`Go to slide ${index + 1}`}
+            aria-label={`Go to slide ${index + 1}`}
             className={`transition-all duration-500 rounded-full ${
               index === currentSlide 
                 ? "w-12 h-3 bg-gradient-to-r from-cyan-400 to-blue-500 animate-neon-glow" 

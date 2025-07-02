@@ -4,38 +4,38 @@ import { Megaphone, Users, Calendar, Truck, Package, Eye } from "lucide-react";
 const services = [
   {
     icon: Megaphone,
-    title: "Foot Soldier Marketing",
-    description: "Consistent, cost-effective solutions for product availability at traditional trade, retail geo-mapping, and champion listing for new brands.",
+    title: "Investment Management Kenya",
+    description: "Professional portfolio management and investment advisory services for individual and institutional clients across Kenya and East Africa.",
     color: "from-blue-500 to-purple-600"
   },
   {
     icon: Users,
-    title: "Demand Creation",
-    description: "Customized solutions including sampling, mall activation, in-bar activation, salon activation, and street activation to drive consumption.",
+    title: "Corporate Finance Solutions",
+    description: "Comprehensive corporate advisory, mergers & acquisitions, debt restructuring, and capital raising services for businesses in Kenya.",
     color: "from-green-500 to-teal-600"
   },
   {
     icon: Calendar,
-    title: "Events & Experiences",
-    description: "Corporate launches, product launches, conferences, and public concerts managed from conceptualization to execution.",
+    title: "Risk Management Services",
+    description: "Strategic risk assessment, compliance advisory, and risk mitigation solutions to protect and grow your business investments.",
     color: "from-orange-500 to-red-600"
   },
   {
     icon: Truck,
-    title: "Mobile Experiences",
-    description: "Roadshows and mobile marketing with fully equipped rigs to engage mass markets at scale and lower cost per contact.",
+    title: "Wealth Management Kenya",
+    description: "Personalized wealth planning, estate planning, and financial advisory services for high-net-worth individuals and families.",
     color: "from-purple-500 to-pink-600"
   },
   {
     icon: Package,
-    title: "Merchandising",
-    description: "Point-of-purchase optimization through retail merchandisers, branded units, and category management to maximize brand visibility.",
+    title: "Financial Advisory",
+    description: "Expert financial consulting, business valuation, and strategic financial planning to optimize your financial performance.",
     color: "from-indigo-500 to-blue-600"
   },
   {
     icon: Eye,
-    title: "Visibility & POS",
-    description: "Innovative POS solutions from idealization to production and placement, ensuring brands stay ahead in the competitive landscape.",
+    title: "Capital Markets Services",
+    description: "Capital market advisory, IPO preparation, bond issuance, and securities trading services for companies seeking capital growth.",
     color: "from-cyan-500 to-teal-600"
   }
 ];

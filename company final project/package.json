@@ -4,11 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --host 0.0.0.0 --force",
+    "dev:fast": "vite --host 0.0.0.0 --force --no-deps",
     "build": "vite build",
+    "build:fast": "vite build --mode production --minify esbuild",
     "build:dev": "vite build --mode development",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "lint": "eslint . --cache",
+    "preview": "vite preview --host 0.0.0.0",
+    "clean": "rm -rf dist node_modules/.vite"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.9.0",

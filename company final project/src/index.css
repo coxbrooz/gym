@@ -5,6 +5,35 @@
 /* Import custom animations */
 @import './components/animations.css';
 
+/* Performance optimizations */
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  font-feature-settings: 'kern' 1;
+  text-rendering: optimizeSpeed;
+}
+
+body {
+  font-synthesis: none;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+/* GPU acceleration for animations */
+.animate-blob,
+.animate-morphing,
+.animate-gradient-shift,
+.animate-float {
+  will-change: transform;
+  transform: translateZ(0);
+}
+
 /* Definition of the design system. All colors, gradients, fonts, etc should be defined here. */
 
 :root {

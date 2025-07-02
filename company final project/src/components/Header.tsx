@@ -1,8 +1,12 @@
-import { useState } from "react";
+import { useState, useCallback, memo } from "react";
 import { Menu, X } from "lucide-react";
 
-export const Header = () => {
+export const Header = memo(() => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const toggleMenu = useCallback(() => {
+    setIsMenuOpen(prev => !prev);
+  }, []);
 
   return (
     <header className="bg-black/95 backdrop-blur-xl border-b border-gray-800 fixed w-full z-50 shadow-lg">
@@ -43,7 +47,7 @@ export const Header = () => {
 
           <button
             className="md:hidden p-2 rounded text-white hover:text-gray-300 transition-all duration-300"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            onClick={toggleMenu}
           >
             {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -62,4 +66,4 @@ export const Header = () => {
       </div>
     </header>
   );
-};
+});

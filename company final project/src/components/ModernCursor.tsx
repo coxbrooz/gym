@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import './ModernCursor.css';
 
 export const ModernCursor = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -33,14 +34,14 @@ export const ModernCursor = () => {
 
   return (
     <>
-      {/* Main cursor */}
       <div
-        className={`fixed pointer-events-none z-50 transition-all duration-200 ${
+        className={`modern-cursor-main fixed pointer-events-none z-50 transition-all duration-200 ${
           isHovered ? 'scale-150' : 'scale-100'
         }`}
         style={{
-          left: mousePosition.x - 8,
-          top: mousePosition.y - 8,
+          // @ts-expect-error
+          '--cursor-x': `${mousePosition.x - 8}px`,
+          '--cursor-y': `${mousePosition.y - 8}px`,
         }}
       >
         <div className="w-4 h-4 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full opacity-80"></div>
@@ -48,10 +49,11 @@ export const ModernCursor = () => {
       
       {/* Trailing cursor */}
       <div
-        className="fixed pointer-events-none z-40 transition-all duration-500"
+        className="modern-cursor-trail fixed pointer-events-none z-40 transition-all duration-500"
         style={{
-          left: mousePosition.x - 16,
-          top: mousePosition.y - 16,
+          // @ts-expect-error
+          '--cursor-x': `${mousePosition.x - 16}px`,
+          '--cursor-y': `${mousePosition.y - 16}px`,
         }}
       >
         <div className={`w-8 h-8 border-2 border-blue-400 rounded-full ${

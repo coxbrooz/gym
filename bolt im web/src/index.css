@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Performance Optimizations */
+@layer base {
+  /* Optimize font loading */
+  html {
+    font-display: swap;
+  }
+  
+  /* Optimize scrolling performance */
+  * {
+    scroll-behavior: smooth;
+  }
+  
+  /* GPU acceleration for animations */
+  .animate-pulse,
+  .animate-bounce,
+  .transition-all,
+  .transition-transform,
+  .transition-opacity {
+    will-change: transform;
+    transform: translateZ(0);
+  }
+  
+  /* Optimize image rendering */
+  img {
+    image-rendering: optimizeQuality;
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* Critical CSS for above-the-fold content */
+@layer components {
+  .hero-section {
+    contain: layout style paint;
+  }
+  
+  /* Preload critical animations */
+  .hero-gradient {
+    background: linear-gradient(135deg, #fed7aa 0%, #fecaca 50%, #fce7f3 100%);
+  }
+}
+
+/* Utility classes for performance */
+@layer utilities {
+  .gpu-accelerated {
+    transform: translateZ(0);
+    will-change: transform;
+  }
+  
+  .contain-layout {
+    contain: layout;
+  }
+  
+  .contain-paint {
+    contain: paint;
+  }
+}

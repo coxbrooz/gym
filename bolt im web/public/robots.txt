@@ -1,0 +1,16 @@
+# Allow all web crawlers
+User-agent: *
+Allow: /
+
+# Disallow admin areas and sensitive files
+Disallow: /admin/
+Disallow: /backend/
+Disallow: /*.php$
+Disallow: /setup_database.php
+Disallow: /documentation/
+
+# Sitemap location
+Sitemap: https://imprimatur.co.ke/sitemap.xml
+
+# Crawl delay (be respectful to servers)
+Crawl-delay: 1

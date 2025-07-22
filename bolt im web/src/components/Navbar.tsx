@@ -15,14 +15,22 @@ const Navbar = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between items-center">
             <div className="flex items-center space-x-6">
-              <div className="flex items-center">
+              <a
+                href="tel:+254701108911"
+                className="flex items-center hover:text-orange-200 transition-colors"
+                title="Call us now"
+              >
                 <Phone size={14} className="mr-2" />
                 <span>+254 (0) 701 108911</span>
-              </div>
-              <div className="flex items-center">
+              </a>
+              <a
+                href="mailto:info@im.co.ke?subject=Inquiry%20About%20Marketing%20Services&body=Hi%20Imprimatur%20Team,%0A%0AI'm%20interested%20in%20learning%20more%20about%20your%20marketing%20services.%0A%0APlease%20get%20back%20to%20me%20at%20your%20earliest%20convenience.%0A%0AThank%20you!"
+                className="flex items-center hover:text-orange-200 transition-colors"
+                title="Send us an email"
+              >
                 <Mail size={14} className="mr-2" />
                 <span>info@im.co.ke</span>
-              </div>
+              </a>
               <a
                 href="https://wa.me/254701108911?text=Hi%20Imprimatur!%20I'm%20interested%20in%20your%20marketing%20services.%20Could%20you%20please%20provide%20more%20information?"
                 target="_blank"
@@ -55,7 +63,7 @@ const Navbar = () => {
                 <h1 className="text-2xl font-bold bg-gradient-to-r from-orange-600 to-red-600 bg-clip-text text-transparent">
                   IMPRIMATUR
                 </h1>
-                <p className="text-xs text-gray-500 -mt-1">An Imaginative Tribe</p>
+                <p className="text-xs text-gray-500 -mt-1">Imaginative Tribe</p>
               </div>
             </Link>
             
